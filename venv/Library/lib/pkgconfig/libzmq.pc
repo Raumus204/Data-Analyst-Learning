@@ -1,0 +1,12 @@
+prefix=c:/Users/enacr/coding/Data-Analyst/venv/Library
+exec_prefix=c:/Users/enacr/coding/Data-Analyst/venv/Library
+libdir=c:/Users/enacr/coding/Data-Analyst/venv/Library/lib
+includedir=c:/Users/enacr/coding/Data-Analyst/venv/Library/include
+
+Name: libzmq
+Description: 0MQ c++ library
+Version: 4.3.5
+Libs: -L${libdir} -lzmq
+Libs.private: 
+Requires.private: 
+Cflags: -I${includedir} 
